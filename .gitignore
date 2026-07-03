@@ -217,7 +217,15 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 
+# Large raw test videos (too big for git)
 test_video.mp4
-outputs
-datasets
-models
+test_video3.mp4
+Test_video2.mp4
+
+# Raw datasets (download via Roboflow — see README)
+datasets/
+
+# Trained model weights (too large for git — download links in README)
+models/
+
+# outputs/ is NOT ignored — output demo videos are committed to the repo
